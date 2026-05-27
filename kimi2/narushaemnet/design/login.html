@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=390, initial-scale=1.0">
+<title>Вход - Дизайн</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+    width: 390px; 
+    min-height: 844px; 
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    color: #0f5132;
+}
+.header {
+    background: #198754;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+.brand {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.toggler {
+    margin-left: auto;
+    background: none;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: white;
+    font-size: 18px;
+}
+.page {
+    flex: 1;
+    padding: 25px;
+}
+.page-title {
+    font-size: 42px;
+    font-weight: 300;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #0f5132;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.label {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #333;
+}
+.input {
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid #ced4da;
+    border-radius: 50px;
+    font-size: 16px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.btn-submit {
+    width: 100%;
+    padding: 18px;
+    background: #198754;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-top: 15px;
+}
+.footer {
+    background: #212529;
+    color: rgba(255,255,255,0.7);
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+</style>
+</head>
+<body>
+<div class="header">
+    <a href="#" class="brand">Нарушениям.Нет</a>
+    <button class="toggler">☰</button>
+</div>
+<div class="page">
+    <h1 class="page-title">Вход</h1>
+    <form>
+        <div class="form-group">
+            <label class="label">Ваш логин</label>
+            <input type="text" class="input" placeholder="Введите логин">
+        </div>
+        <div class="form-group">
+            <label class="label">Ваш пароль</label>
+            <input type="password" class="input" placeholder="Введите пароль">
+        </div>
+        <input type="submit" class="btn-submit" value="Войти">
+    </form>
+</div>
+<div class="footer">
+    <p>@Нарушениям.Нет<br>2023-2024</p>
+</div>
+</body>
+</html>

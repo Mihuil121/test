@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=390, initial-scale=1.0">
+<title>Главная страница - Дизайн</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+    width: 390px; 
+    min-height: 844px; 
+    font-family: 'Segoe UI', sans-serif;
+    background: #198754;
+    display: flex;
+    flex-direction: column;
+}
+.header {
+    background: #198754;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+.brand {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.toggler {
+    margin-left: auto;
+    background: none;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: white;
+    font-size: 18px;
+}
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    text-align: center;
+}
+.title {
+    color: white;
+    font-size: 48px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+.description {
+    color: rgba(255,255,255,0.9);
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+.btn-main {
+    background: white;
+    color: #198754;
+    padding: 18px 40px;
+    border-radius: 50px;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+}
+.slogan {
+    color: white;
+    font-size: 28px;
+    font-weight: 300;
+    margin-top: 20px;
+}
+.footer {
+    background: #212529;
+    color: rgba(255,255,255,0.7);
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+</style>
+</head>
+<body>
+<div class="header">
+    <a href="#" class="brand">Нарушениям.Нет</a>
+    <button class="toggler">☰</button>
+</div>
+<div class="content">
+    <h1 class="title">Нарушениям.Нет</h1>
+    <p class="description">Наш портал представляет собой информационную систему для помощи полиции по своевременной фиксации нарушений правил дорожного движения.</p>
+    <a href="#" class="btn-main">Подать заявление</a>
+    <h2 class="slogan">Будь ответственным гражданином!</h2>
+</div>
+<div class="footer">
+    <p>@Нарушениям.Нет<br>2023-2024</p>
+</div>
+</body>
+</html>

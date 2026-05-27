@@ -1,0 +1,31 @@
+@font-face {
+    font-family: 'Raleway';
+    src: url('/assets/font/raleway/static/Raleway-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+header, footer { 
+    font-family: 'Raleway', sans-serif; 
+} 
+
+section.page { 
+    min-height: 83vh; 
+} 
+
+div.cards_btn a { 
+    width: 48%; 
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+}
+
+.rounded-pill {
+    border-radius: 50rem !important;
+}
+
+.rounded-5 {
+    border-radius: 2rem !important;
+}

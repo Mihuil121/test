@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=390, initial-scale=1.0">
+<title>Админ панель - Дизайн</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+    width: 390px; 
+    min-height: 844px; 
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    color: #0f5132;
+}
+.header {
+    background: #198754;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+.brand {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.nav-links {
+    margin-left: auto;
+    display: flex;
+    gap: 12px;
+}
+.nav-links a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    font-size: 12px;
+}
+.page {
+    flex: 1;
+    padding: 25px;
+}
+.page-title {
+    font-size: 28px;
+    font-weight: 300;
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0f5132;
+}
+.card {
+    background: white;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.card-title {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #333;
+}
+.card p {
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #555;
+}
+.card .label {
+    font-weight: 600;
+    color: #0f5132;
+}
+.status-new { color: #0d6efd; font-weight: 600; }
+.status-confirmed { color: #198754; font-weight: 600; }
+.status-cancelled { color: #6c757d; font-weight: 600; }
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    gap: 10px;
+}
+.btn-confirm {
+    flex: 1;
+    padding: 12px;
+    background: #198754;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+.btn-cancel {
+    flex: 1;
+    padding: 12px;
+    background: white;
+    color: #198754;
+    border: 1px solid #198754;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+.footer {
+    background: #212529;
+    color: rgba(255,255,255,0.7);
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+</style>
+</head>
+<body>
+<div class="header">
+    <a href="#" class="brand">Нарушениям.Нет</a>
+    <div class="nav-links">
+        <a href="#">Админ</a>
+        <a href="#">Выйти</a>
+    </div>
+</div>
+<div class="page">
+    <h1 class="page-title">Панель администратора</h1>
+    
+    <div class="card">
+        <div class="card-title">Нарушение №45821</div>
+        <p><span class="label">Фамилия:</span> Петров</p>
+        <p><span class="label">Имя:</span> Петр</p>
+        <p><span class="label">Отчество:</span> Петрович</p>
+        <p><span class="label">Статус:</span> <span class="status-new">Новый</span></p>
+        <p><span class="label">Гос номер авто:</span> А123БВ777</p>
+        <p>Превышение скорости на 40 км/ч по адресу ул. Ленина, д. 15</p>
+        <div class="card-actions">
+            <a href="#" class="btn-confirm">Подтвердить</a>
+            <a href="#" class="btn-cancel">Отменить</a>
+        </div>
+    </div>
+    
+    <div class="card">
+        <div class="card-title">Нарушение №45803</div>
+        <p><span class="label">Фамилия:</span> Сидорова</p>
+        <p><span class="label">Имя:</span> Анна</p>
+        <p><span class="label">Отчество:</span> Владимировна</p>
+        <p><span class="label">Статус:</span> <span class="status-confirmed">Подтвержден</span></p>
+        <p><span class="label">Гос номер авто:</span> В456НР199</p>
+        <p>Проезд на красный свет на перекрестке ул. Гагарина и пр. Мира</p>
+    </div>
+    
+    <div class="card">
+        <div class="card-title">Нарушение №45789</div>
+        <p><span class="label">Фамилия:</span> Иванов</p>
+        <p><span class="label">Имя:</span> Иван</p>
+        <p><span class="label">Отчество:</span> Иванович</p>
+        <p><span class="label">Статус:</span> <span class="status-cancelled">Отменен</span></p>
+        <p><span class="label">Гос номер авто:</span> Е777КМ777</p>
+        <p>Парковка в неположенном месте у входа в ТЦ "Галерея"</p>
+    </div>
+</div>
+<div class="footer">
+    <p>@Нарушениям.Нет<br>2023-2024</p>
+</div>
+</body>
+</html>
