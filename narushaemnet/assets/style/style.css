@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
+
 @font-face {
     font-family: 'Raleway';
     src: url('/assets/font/raleway/static/Raleway-Regular.woff2') format('woff2');
@@ -6,9 +8,15 @@
     font-display: swap;
 }
 
-header, footer { 
-    font-family: 'Raleway', sans-serif; 
-} 
+:root {
+    --font-main: 'Inter', sans-serif;
+    --font-brand: 'Raleway', sans-serif;
+    --font-accent: 'Playfair Display', serif;
+}
+
+header, footer {
+    font-family: var(--font-brand);
+}
 
 section.page { 
     min-height: 83vh; 
@@ -19,7 +27,30 @@ div.cards_btn a {
 }
 
 body {
-    font-family: 'Raleway', sans-serif;
+    font-family: var(--font-main);
+}
+
+.navbar-brand {
+    font-family: var(--font-brand);
+    font-weight: 700;
+}
+
+.navbar .nav-link {
+    font-family: var(--font-accent);
+    font-weight: 600;
+}
+
+h1, h2, h3, .display-1, .display-4, .display-6 {
+    font-family: var(--font-accent);
+}
+
+.form-label {
+    font-family: var(--font-brand);
+    font-weight: 600;
+}
+
+.btn {
+    font-family: var(--font-brand);
 }
 
 .rounded-pill {
